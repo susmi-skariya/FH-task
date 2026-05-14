@@ -1,0 +1,5 @@
+file=open("data.txt","r")
+c=file.read()
+words=c.split()
+print(len(words))
+file.close()
